@@ -1,0 +1,43 @@
+# CodeIgniter Environment
+.env
+.env.local
+.env.*.local
+
+# Composer
+/vendor/
+composer.lock
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Writable directories (logs, cache, uploads)
+writable/cache/*
+writable/logs/*
+writable/session/*
+writable/uploads/*
+!writable/.gitkeep
+
+# Node (if used)
+node_modules/
+npm-debug.log
+
+# OS
+Thumbs.db
+.DS_Store
+
+# PhpStorm
+.phpstorm.meta.php
+.idea/
+
+# Test coverage
+coverage/
+
+# Temporary files
+*.tmp
+*.temp
+*.bak
